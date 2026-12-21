@@ -1,0 +1,6 @@
+{
+  "name": "EmoSense – Emotion-Aware Communication Chatbot",
+  "description": "An AI-powered emotion-aware communication chatbot that estimates emotional signals from text and voice, adapts its tone and explanation style in English, Telugu, and Hindi, and visualizes conversation trends.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
